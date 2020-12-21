@@ -1,0 +1,25 @@
+Welcome to the WebDocker wiki!
+
+Current Roadmap for the Project:
+
+- [ ] Add LICENSE
+- [ ] Support dynamic linked binaries
+- [ ] Support file system writing
+- [ ] Code style clean up
+- [ ] Migrate to WebWorker
+- [ ] More system calls
+- [ ] Run Python and clang
+- [ ] GUI to displaying filesystem
+- [ ] File uploading to filesystem
+- [ ] Introduction website and logo
+- [ ] Adding network support through
+  - WebRTC
+  - WebSocket
+  - socket.io
+  - LocalStorage for tabs
+- [ ] Persist container state
+- [ ] Docker image management
+- [ ] Add HTTP interception proxy
+- [ ] Add "Try on WebDocker" for some images
+- [ ] Improve unicorn.js speed
+- [ ] Webernetes
