@@ -5,13 +5,14 @@ Current Roadmap for the Project:
 - [ ] Add LICENSE
 - [ ] Support dynamic linked binaries
 - [ ] Support file system writing
-- [ ] Code style clean up
+- [ ] Code style clean up into npm modules
 - [ ] Migrate to WebWorker
 - [ ] More system calls
 - [ ] Run Python and clang
 - [ ] GUI to displaying filesystem
 - [ ] File uploading to filesystem
 - [ ] Introduction website and logo
+- [ ] Test cases
 - [ ] Adding network support through
   - WebRTC
   - WebSocket
