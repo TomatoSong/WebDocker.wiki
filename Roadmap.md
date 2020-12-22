@@ -2,7 +2,7 @@ Welcome to the WebDocker wiki!
 
 Current Roadmap for the Project:
 
-- [ ] Add LICENSE
+- [x] Add LICENSE
 - [ ] Support dynamic linked binaries
 - [ ] Support file system writing
 - [ ] Code style clean up into npm modules
