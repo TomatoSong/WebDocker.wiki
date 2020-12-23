@@ -19,6 +19,7 @@ Current Roadmap for the Project:
   - socket.io
   - LocalStorage for tabs
 - [ ] Persist container state
+- [ ] Add multiple architecture
 - [ ] Docker image management
 - [ ] Add HTTP interception proxy
 - [ ] Add "Try on WebDocker" for some images
