@@ -7,6 +7,7 @@ Current Roadmap for the Project:
 - [ ] Support file system writing
 - [ ] Code style clean up into npm modules
 - [ ] Migrate to WebWorker
+- [ ] Signal handling
 - [ ] More system calls
 - [ ] Run Python and clang
 - [ ] GUI to displaying filesystem
