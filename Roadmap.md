@@ -5,10 +5,11 @@ Current Roadmap for the Project:
 - [x] Add LICENSE
 - [x] Support dynamic linked binaries
 - [ ] Support file system writing
-- [ ] Code style clean up into npm modules
+- [x] Code style clean up into npm modules
 - [ ] Migrate to WebWorker
 - [ ] Signal handling
 - [ ] More system calls
+- [ ] Open API to modify system cals
 - [ ] Run Python and clang
 - [ ] GUI to displaying filesystem
 - [ ] File uploading to filesystem
