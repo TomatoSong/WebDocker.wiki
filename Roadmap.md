@@ -16,10 +16,11 @@ Current Roadmap for the Project:
 - [ ] Introduction website and logo
 - [ ] Test cases
 - [ ] Adding network support through
+  - Service Worker
   - WebRTC
   - WebSocket
   - socket.io
-  - LocalStorage for tabs
+  - ~~LocalStorage for tabs~~
 - [ ] Persist container state
 - [ ] Add multiple architecture
 - [ ] Docker image management
