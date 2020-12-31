@@ -10,8 +10,9 @@ Current Roadmap for the Project:
 - [ ] Signal handling
 - [ ] More system calls
 - [ ] Open API to modify system cals
-- [ ] Run Python and clang
+- [ ] Run ~~Python~~ Ruby and ~~clang~~ tcc
 - [ ] GUI to displaying filesystem
+  - Separate project probably use React
 - [ ] File uploading to filesystem
 - [ ] Introduction website and logo
 - [ ] Test cases
@@ -28,3 +29,4 @@ Current Roadmap for the Project:
 - [ ] Add "Try on WebDocker" for some images
 - [ ] Improve unicorn.js speed
 - [ ] Webernetes
+- [ ] GPU access through WebGL
