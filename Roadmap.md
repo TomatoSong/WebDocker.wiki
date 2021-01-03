@@ -6,15 +6,15 @@ Current Roadmap for the Project:
 - [x] Support dynamic linked binaries
 - [ ] Support file system writing
 - [x] Code style clean up into npm modules
-- [ ] Migrate to WebWorker
+- [x] Migrate to WebWorker
 - [ ] Signal handling
-- [ ] More system calls
-- [ ] Open API to modify system cals
+- [x] More system calls
+- [ ] Open API to modify system calls
 - [ ] Run ~~Python~~ Ruby and ~~clang~~ tcc
-- [ ] GUI to displaying filesystem
-  - Separate project probably use React
+- [ ] GUI plugin to displaying filesystem
+  - Separate project probably, use React
 - [ ] File uploading to filesystem
-- [ ] Introduction website and logo
+- [ ] Introduction website and project logo
 - [ ] Test cases
 - [ ] Adding network support through
   - Service Worker
@@ -24,9 +24,10 @@ Current Roadmap for the Project:
   - ~~LocalStorage for tabs~~
 - [ ] Persist container state
 - [ ] Add multiple architecture
+  - armv7, aarch64
 - [ ] Docker image management
-- [ ] Add HTTP interception proxy
-- [ ] Add "Try on WebDocker" for some images
+- [x] Add HTTP interception proxy
+- [ ] Add "Try on WebDocker" to DockerHub
 - [ ] Improve unicorn.js speed
 - [ ] Webernetes
 - [ ] GPU access through WebGL
