@@ -31,3 +31,4 @@ Current Roadmap for the Project:
 - [ ] Improve unicorn.js speed
 - [ ] Webernetes
 - [ ] GPU access through WebGL
+- [ ] Code splitting
