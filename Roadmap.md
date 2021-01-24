@@ -32,3 +32,4 @@ Current Roadmap for the Project:
 - [ ] Webernetes
 - [ ] GPU access through WebGL
 - [ ] Code splitting
+- [ ] WebUSB, like iOS jailbreaking
