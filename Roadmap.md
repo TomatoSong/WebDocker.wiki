@@ -33,3 +33,4 @@ Current Roadmap for the Project:
 - [ ] GPU access through WebGL
 - [ ] Code splitting
 - [ ] WebUSB, like iOS jailbreaking
+- [ ] Design icon, whale play with ball
