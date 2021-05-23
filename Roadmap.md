@@ -11,10 +11,11 @@ Current Roadmap for the Project:
 - [x] More system calls
 - [ ] Open API to modify system calls
 - [ ] Run ~~Python~~ Ruby and ~~clang~~ tcc
-- [ ] GUI plugin to displaying filesystem
+- [x] GUI plugin to displaying filesystem
   - Separate project probably, use React
 - [ ] File uploading to filesystem
 - [ ] Introduction website and project logo
+  - Design icon, whale play with ball
 - [ ] Test cases
 - [ ] Adding network support through
   - Service Worker
@@ -28,9 +29,8 @@ Current Roadmap for the Project:
 - [ ] Docker image management
 - [x] Add HTTP interception proxy
 - [ ] Add "Try on WebDocker" to DockerHub
-- [ ] Improve unicorn.js speed
+- [x] Improve unicorn.js speed
 - [ ] Webernetes
 - [ ] GPU access through WebGL
-- [ ] Code splitting
-- [ ] WebUSB, like iOS jailbreaking
-- [ ] Design icon, whale play with ball
+- [x] Code splitting
+- [x] WebUSB, like iOS jailbreaking
